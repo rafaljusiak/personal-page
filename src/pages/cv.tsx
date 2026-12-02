@@ -865,8 +865,8 @@ export default () => {
             <SkillCategory>
               <SkillCategoryTitle>AI AND LLM:</SkillCategoryTitle>
               <SkillsList>
-                LLM integrations, AI agents, tool calling, Anthropic Claude API, Claude Managed Agents,
-                Claude Code
+                LLM integrations, AI agents, Anthropic Claude API, Claude Managed Agents,
+                AI-assisted development with Claude Code (design, implementation, tests, review)
               </SkillsList>
             </SkillCategory>
 
@@ -884,22 +884,6 @@ export default () => {
               </SkillsList>
             </SkillCategory>
           </SkillsGrid>
-        </Section>
-
-        <Section>
-          <SectionTitle>Ownership and ways of working</SectionTitle>
-          <BulletList>
-            <li>
-              <b>Ownership:</b> Design docs before large features; willing to scrap my own design
-              when it is wrong (three architectures in nine days on one feature, the first fully
-              reverted). Set standards for the team - a whole test suite migrated to uv + pytest,
-              shared AI tooling; mentor developers and run technical interviews.
-            </li>
-            <li>
-              <b>AI-assisted engineering:</b> Claude Code is my daily tool, from exploring designs to
-              implementation, tests and review.
-            </li>
-          </BulletList>
         </Section>
 
         <InfoRow>
