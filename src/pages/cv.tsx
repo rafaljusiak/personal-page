@@ -752,9 +752,10 @@ export default () => {
             <BulletList>
               <li>
                 Main technical owner of a leading baby-food brand's{" "}
-                <strong>e-commerce platform</strong> on unmaintained legacy Wagtail (Django CMS):
-                upgraded the whole stack, refactored legacy code, improved CI and shipped new
-                features for the brand's managers.
+                <strong>e-commerce platform</strong> on <strong>Wagtail</strong> (Django CMS):
+                upgraded the whole stack, refactored legacy code and shipped new features for the
+                brand's managers; ran it on AWS with infrastructure as code in{" "}
+                <strong>Terraform</strong> and an improved CI pipeline.
               </li>
               <li>
                 Built a pricing-synchronisation service (Django, <strong>Celery</strong>, AWS) for a
